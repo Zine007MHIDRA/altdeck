@@ -1,0 +1,13 @@
+AltDeck includes software by 626 Labs LLC, modified.
+
+Multi-launcher app, version 1.45.0.0
+Copyright (c) 2026 626 Labs LLC. MIT License, in full in LICENSE.
+Changes: renamed to AltDeck; updater not started; window grid, low-memory mode,
+home servers for auto rejoin and keep active added. 626 Labs did not make,
+review or approve this version.
+
+Ur AFK, commit c3b57dd
+Copyright 2026 626Labs LLC. Apache License 2.0, in full in LICENSE-APACHE-2.0.txt.
+Used in: the KeepActive folder of the app.
+Changes: runs inside the app instead of as a plugin, waits while the person is
+using the PC, and has no random timing.
